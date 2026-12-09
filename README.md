@@ -39,16 +39,14 @@ R2=39 KΩ
 5.	Plot the graph & show the relationship between Input sine wave & Output
 
 
-  **CIRCUIT DIAGRAM**
+  **CIRCUIT DIAGRAM****TABULATION:**
 
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-09 at 2 21 19 PM" src="https://github.com/user-attachments/assets/2cac7cd8-3f87-40f0-81a2-6033d45abc68" />
 
   **MODEL GRAPH:**
 
-
-  **TABULATION:**
- 
-
-**MODEL CALCULATION:**
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-09 at 2 22 16 PM" src="https://github.com/user-attachments/assets/7c68ee43-ae23-4097-b3f3-dc8b234fd3ad" />
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/48b06501-9a85-49db-a604-e0bc75084f8a" />
 
 
 
